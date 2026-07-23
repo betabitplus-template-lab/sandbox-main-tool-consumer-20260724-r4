@@ -1,0 +1,42 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "enabledManagers": [
+    "pep621"
+  ],
+  "dependencyDashboard": false,
+  "prCreation": "immediate",
+  "packageRules": [
+    {
+      "description": "Keep pre-1.0 updates manual",
+      "matchManagers": [
+        "pep621"
+      ],
+      "matchCurrentVersion": "<1.0.0",
+      "automerge": false
+    },
+    {
+      "description": "Automerge stable patch and minor updates after CI",
+      "matchManagers": [
+        "pep621"
+      ],
+      "matchCurrentVersion": ">=1.0.0",
+      "matchUpdateTypes": [
+        "patch",
+        "minor"
+      ],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true
+    },
+    {
+      "description": "Keep major updates manual",
+      "matchManagers": [
+        "pep621"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "automerge": false
+    }
+  ]
+}

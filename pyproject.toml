@@ -1,0 +1,11 @@
+[project]
+name = "main-only-tool-consumer"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["ternforge-main-only-lab-tool"]
+
+[tool.uv]
+required-version = "0.10.0"
+
+[tool.uv.sources]
+ternforge-main-only-lab-tool = { git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git", tag = "v0.1.0" }

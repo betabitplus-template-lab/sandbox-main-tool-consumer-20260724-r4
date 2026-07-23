@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[[package]]
+name = "main-only-tool-consumer"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "ternforge-main-only-lab-tool" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "ternforge-main-only-lab-tool", git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git?tag=v0.1.0" }]
+
+[[package]]
+name = "ternforge-main-only-lab-tool"
+version = "0.1.0"
+source = { git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git?tag=v0.1.0#c9f9a0de7721320f3e31c5fedee5bf064427facf" }
