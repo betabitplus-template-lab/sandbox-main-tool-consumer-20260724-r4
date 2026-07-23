@@ -5,7 +5,6 @@
   ],
   "dependencyDashboard": false,
   "prCreation": "immediate",
-  "recreateWhen": "always",
   "packageRules": [
     {
       "description": "Keep pre-1.0 updates manual",
