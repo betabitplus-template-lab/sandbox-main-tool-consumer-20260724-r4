@@ -11,9 +11,9 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "ternforge-main-only-lab-tool", git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git?tag=v1.1.0" }]
+requires-dist = [{ name = "ternforge-main-only-lab-tool", git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git?tag=v2.0.0" }]
 
 [[package]]
 name = "ternforge-main-only-lab-tool"
-version = "1.1.0"
-source = { git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git?tag=v1.1.0#ced23aa685068004324fc9c078b1f25f7e3ff428" }
+version = "2.0.0"
+source = { git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git?tag=v2.0.0#7286e4fe909f51604a108f877d19ae8970f65223" }
