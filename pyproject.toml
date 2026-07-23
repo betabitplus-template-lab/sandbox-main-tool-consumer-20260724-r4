@@ -8,4 +8,4 @@ dependencies = ["ternforge-main-only-lab-tool"]
 required-version = "0.10.0"
 
 [tool.uv.sources]
-ternforge-main-only-lab-tool = { git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git", tag = "v0.1.0" }
+ternforge-main-only-lab-tool = { git = "https://github.com/betabitplus-template-lab/sandbox-main-tool-20260724-r4.git", tag = "v0.2.0" }
