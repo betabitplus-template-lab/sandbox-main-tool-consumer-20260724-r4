@@ -1,10 +1,11 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "": "https://docs.renovatebot.com/renovate-schema.json",
   "enabledManagers": [
     "pep621"
   ],
   "dependencyDashboard": false,
   "prCreation": "immediate",
+  "recreateWhen": "always",
   "packageRules": [
     {
       "description": "Keep pre-1.0 updates manual",
